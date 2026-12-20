@@ -8,5 +8,4 @@ Pause is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/Pause)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
